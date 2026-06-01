@@ -12,11 +12,13 @@
   --font-literata: "Literata", sans-serif;
 }
 
-mark {
-  background-color: rgba(37, 99, 235, 0.1); /* faint blue tint */
+mark,
+.writeup-inline-code {
+  background-color: rgba(37, 99, 235, 0.22);
   color: inherit;
   border-radius: 3px;
   padding: 0 3px;
+  font-family: inherit;
 }
 
 

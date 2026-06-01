@@ -4,6 +4,8 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import "./index.css";
 import App from "./App";
 import WriteupPage from "./WriteupPage";
+import wuwaContent from "./writeups/wuwa.md?raw";
+import byovdContent from "./writeups/byovd-shield.md?raw";
 
 ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
   <React.StrictMode>
@@ -14,8 +16,19 @@ ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
           path="/writeups/anticheat"
           element={
             <WriteupPage
-              file={"/writeups/wuwa.md"}
+              content={wuwaContent}
               title="Defeating Anticheat Expert"
+              date="June 2024"
+            />
+          }
+        />
+        <Route
+          path="/writeups/byovd-shield"
+          element={
+            <WriteupPage
+              content={byovdContent}
+              title="Finding a Novel BYOVD Driver in Disk Restoration Software"
+              date="May 2026"
             />
           }
         />

@@ -2,8 +2,9 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 
 import writeup1 from "./assets/ace.jpg";
-import writeup2 from "./assets/hackmit.png";
-import writeup3 from "./assets/mmspace.gif";
+import writeup2 from "./assets/byovd-shield.png";
+import writeup3 from "./assets/hackmit.png";
+import writeup4 from "./assets/mmspace.gif";
 
 const container = {
   hidden: { opacity: 1 },
@@ -31,12 +32,17 @@ const App = () => {
       href: "/writeups/anticheat",
     },
     {
-      title: "HackMIT 2024",
+      title: "Finding a Novel BYOVD Driver",
       src: writeup2,
+      href: "/writeups/byovd-shield",
+    },
+    {
+      title: "HackMIT 2024",
+      src: writeup3,
     },
     {
       title: "Mapping Windows Memory Regions",
-      src: writeup3,
+      src: writeup4,
     },
   ];
 
